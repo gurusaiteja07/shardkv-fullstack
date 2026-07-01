@@ -1,0 +1,39 @@
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments 
+venv/
+.venv/
+env/
+lib/
+lib64/
+
+# Secrets & Configuration
+.env
+.env.local
+.env.*
+*.pem
+
+# Editor & OS Environments (VS Code, Windows/WSL, Mac)
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs & Testing
+*.log
+.pytest_cache/
+is this gitignore ok
+
+# Docker volumes / local data
+docker-data/
+*.sqlite
+
+# Node 
+node_modules/
+
+# Coverage reports
+htmlcov/
+.coverage
